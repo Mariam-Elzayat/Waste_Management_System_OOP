@@ -15,11 +15,15 @@ A console-based Waste Management System built in C++ applying Object-Oriented Pr
 - Calculate and display total accumulated points.
 
 ## How to Compile and Run
-Using g++:
+Using `g++`:
 
-`bash
+```bash
 g++ -std=c++17 main.cpp -o waste_system
 ./waste_system
+```
+
+## Run Online
+- [Run on OnlineGDB](https://onlinegdb.com/js2X_JLJ_G)
 
 ## Team Members
 - Mariam Elzayat
@@ -28,3 +32,4 @@ g++ -std=c++17 main.cpp -o waste_system
 - Merna Alaa
 - Nada Wael
 - Hedia Hussien
+-
