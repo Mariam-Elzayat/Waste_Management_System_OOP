@@ -32,4 +32,4 @@ g++ -std=c++17 main.cpp -o waste_system
 - Merna Alaa
 - Nada Wael
 - Hedia Hussien
--
+
